@@ -1,2 +1,3 @@
-# ckh-ai-node
+# CKH AI Node
+
 Local AI compute node
